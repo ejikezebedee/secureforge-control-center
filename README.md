@@ -1,5 +1,7 @@
 # SecureForge Control Center
 
+![SecureForge Control Center product cover](./assets/secureforge-product-cover.png)
+
 SecureForge Control Center is a local-first defensive security posture, compliance, secret-scanning, and remediation management platform for developers, small businesses, and technical teams preparing software for public release.
 
 It scans a local project folder, classifies findings, tracks remediation status, produces audit logs, and generates Markdown release-readiness reports.
